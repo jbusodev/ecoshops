@@ -355,9 +355,12 @@ route('post', '/web/shops/(\\d+)(?:/{num}/{num})?', async (ctx) => {
     const shop = findShop(db, Number(params[0]));
     if (shop.user_id !== null && shop.user_id !== user.id) fail(403, msg('forbidden'));
 
+    // PATCH: update the fields the form sent; optional ones may be cleared, required ones may not
     const fields = shopFields(body);
+    const optional = ['openingTime', 'website', 'state'];
     for (const [key, value] of Object.entries(fields)) {
-        if (value !== '' && value !== null) (shop as any)[key] = value;
+        if (!(key in body)) continue;
+        if (optional.includes(key) || (value !== '' && value !== null)) (shop as any)[key] = value;
     }
     if (Array.isArray(body.categories_ids)) shop.categories_ids = body.categories_ids.map(Number);
     if (Array.isArray(body.deleted_images_ids)) {

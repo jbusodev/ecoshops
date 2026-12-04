@@ -3,7 +3,6 @@ import { useProfile } from "@/context/ProfileContext";
 import { Popover, PopoverContent, PopoverTrigger } from "@nextui-org/popover";
 import { Edit, Info } from "lucide-react";
 import { useTranslations } from "next-intl";
-import { useSearchParams } from "next/navigation";
 import { useRouter } from "i18n/routing";
 
 interface EditButtonProps {
@@ -12,17 +11,18 @@ interface EditButtonProps {
 
 const EditButton: React.FC<EditButtonProps> = () => {
     const t = useTranslations('Edit')
-    const url = new URL(window.location.href)
     const router = useRouter()
     const { profile } = useProfile()
     const { setSelectedShop } = useShopsContext()
 
     const handleVerify = () => {
         setSelectedShop(undefined)
-        router.push({ pathname: '/profile', query: Object.fromEntries(useSearchParams()) })
+        router.push({ pathname: '/profile', query: Object.fromEntries(new URLSearchParams(window.location.search)) })
     }
 
     const handleEdit = () => {
+        // read the URL now: shop pages change it client-side after this component rendered
+        const url = new URL(window.location.href)
         url.searchParams.set('action', 'edit')
         window.history.pushState(null, '', url.toString())
     }

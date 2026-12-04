@@ -11,7 +11,7 @@ import { Clock, Globe, Lock, LockOpen, MapPin, Phone, Store, Tag } from 'lucide-
 import { Category, DatabaseItem, ImageFile, ReportCreatePayload, Shop, ShopUpdatePayload, Type } from '@/lib/types';
 import { CATEGORIES_INTL_DICT, COUNTRIES, INIT_LATITUDE, INIT_LONGITUDE, REPORT_INTL_DICT, TYPES_INTL_DICT } from '@/lib/consts';
 // Utils & Validation
-import { sanitizeData, translateDict } from '@/lib/utils';
+import { sanitizeData, slugUrl, translateDict } from '@/lib/utils';
 import { useValidationSchemas, validateInput } from '@/lib/validation';
 // Context Providers
 import { useProfile } from '@/context/ProfileContext';
@@ -52,6 +52,7 @@ type reportErrors = Partial<ReportCreatePayload> & {
 const ShopInfo: React.FC<ShopInfoProps> = ({ errors, setErrors }) => {
   const locale = useLocale()
   const t = useTranslations('ShopsPage')
+  const tNewShop = useTranslations('NewShop')
   const tValidation = useTranslations('Validation')
 
   const { location, setLocation, resetLocation, isPickingLocation, setSelectedShop, confirmedLocation } = useShopsContext()
@@ -101,7 +102,6 @@ const ShopInfo: React.FC<ShopInfoProps> = ({ errors, setErrors }) => {
   const [reportErrors, setReportErrors] = useState<reportErrors>({ message: '' })
   const [showMoodal, setShowModal] = useState(false)
 
-  const url = new URL(window.location.href)
   const pathname = usePathname();
   const action = searchParams.get('action')
   const { profile, setProfile } = useProfile()
@@ -284,7 +284,7 @@ const ShopInfo: React.FC<ShopInfoProps> = ({ errors, setErrors }) => {
     setIsLoading(false);
 
     // refresh shops without reloading page
-    pushUrl(`/${locale}/shops/${shopId}`)
+    pushUrl(slugUrl(locale, result.data as Shop))
     window.scrollTo({ top: 0 });
     // window.location.reload() // find better solution to avoid refresh
   }
@@ -292,6 +292,7 @@ const ShopInfo: React.FC<ShopInfoProps> = ({ errors, setErrors }) => {
   const handleCancel = (event: React.FormEvent) => {
     event.preventDefault();
     resetLocation()
+    const url = new URL(window.location.href)
     url.searchParams.delete('action')
     window.history.pushState(null, '', url) // Exit edit mode
     setErrors({}); // Clear any validation errors
@@ -624,15 +625,16 @@ const ShopInfo: React.FC<ShopInfoProps> = ({ errors, setErrors }) => {
               <input type='number' name='latitude' value={formData.latitude} readOnly placeholder='' className='hidden' />
               <input type='number' name='longitude' value={formData.longitude} readOnly placeholder='' className='hidden' />
               <div className="flex gap-x-4">
-                <input id='zip' name='state' value={formData.zip} onChange={handleChange} placeholder={t('placeholder.zip')} />
+                <input id='zip' name='zip' value={formData.zip} onChange={handleChange} placeholder={t('placeholder.zip')} />
                 <input id='city' name='city' value={formData.city} onChange={handleChange} placeholder={t('placeholder.city')} />
               </div>
+              <input id='state' name='state' value={formData.state || ''} onChange={handleChange} placeholder={tNewShop('form.region')} />
               <SelectGroup name='country' labeled={false} label={t('labels.country')} selectedOption={shop?.country} data={COUNTRIES} onChange={handleChange} errors={errors} />
               <div className='flex flex-col md:flex-row'>
                 <label className="flex items-center text-gray-600 dark:text-gray-300" htmlFor='openingTime'>
                   <Clock className="w-5 h-5 mr-3 text-gray-400 shrink-0" />{t('labels.openingHours')}
                 </label>
-                <textarea id='openingTime' name='openingTime' defaultValue={shop?.openingTime || ''} />
+                <textarea id='openingTime' name='openingTime' defaultValue={shop?.openingTime || ''} onChange={handleChange} />
               </div>
               <div className='flex flex-col md:flex-row'>
                 <label className="flex items-center  text-gray-600 dark:text-gray-300 mandatory" htmlFor='phone'>
@@ -646,7 +648,7 @@ const ShopInfo: React.FC<ShopInfoProps> = ({ errors, setErrors }) => {
                 <label className="flex text-gray-600 dark:text-gray-300 shrink-0" htmlFor='website'>
                   <Globe className="w-5 h-5 mr-3 shrink-0 text-gray-400" />{t('labels.website')}
                 </label>
-                <input id='website' name='website' defaultValue={shop?.website || ''} className='truncate' />
+                <input id='website' name='website' defaultValue={shop?.website || ''} onChange={handleChange} className='truncate' />
               </div>
             </section>
           </div>

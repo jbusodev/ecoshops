@@ -120,6 +120,9 @@ const ShopsMap: React.FC<ShopsMapProps> = ({ onChangeShop }) => {
   selectedIdRef.current = selectedShop?.id;
   const isPickingRef = useRef(false);
   isPickingRef.current = isPickingLocation;
+  // The selected-shop marker is hidden while editing a shop: its popup removal is not a user "close".
+  const isEditingRef = useRef(false);
+  isEditingRef.current = action === 'edit';
 
   // open the "confirm location" popup when a location gets picked
   useEffect(() => {
@@ -216,7 +219,7 @@ const ShopsMap: React.FC<ShopsMapProps> = ({ onChangeShop }) => {
       {selectedShop && selectedPosition && !isPickingLocation && action !== 'edit' && (
         <Marker key={`selected-${selectedShop.id}`} position={selectedPosition} icon={icons.get(selectedShop.id) ?? shopIcon(selectedShop)}
           eventHandlers={{ add: (e) => setTimeout(() => e.target.openPopup(), 650) }}>
-          <Popup eventHandlers={{ remove: () => { if (selectedIdRef.current === selectedShop.id) onChangeShop(0) } }} minWidth={160} maxWidth={220}>
+          <Popup eventHandlers={{ remove: () => { if (selectedIdRef.current === selectedShop.id && !isEditingRef.current && !isPickingRef.current) onChangeShop(0) } }} minWidth={160} maxWidth={220}>
             <div className="flex flex-col items-center">
               <div className="img-wrapper overflow-hidden max-h-28 w-full flex justify-center">
                 {selectedShop.images?.length > 0
