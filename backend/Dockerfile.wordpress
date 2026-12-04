@@ -1,0 +1,36 @@
+# This Dockerfile is strictly used for WORDPRESS docker config. To modify other containers, see docker-composer.yml
+FROM wordpress:php8.1-apache
+
+ENV TZ=Europe/Zurich
+# Install dependencies
+# RUN apt-get update && apt-get install -y \
+#     gnupg \
+#     curl
+
+# PHP PDO MySQL extension to communicate with laravel
+RUN apt-get update && docker-php-ext-install pdo_mysql
+
+# Install WP-CLI
+RUN curl -O https://raw.githubusercontent.com/wp-cli/builds/gh-pages/phar/wp-cli.phar && \
+    chmod +x wp-cli.phar && \
+    mv wp-cli.phar /usr/local/bin/wp
+
+# install composer dependencies
+RUN apt update && apt install -y curl unzip \
+    && curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
+
+
+# Add Microsoft repository
+# RUN curl https://packages.microsoft.com/keys/microsoft.asc | apt-key add - \
+#     && curl https://packages.microsoft.com/config/debian/10/prod.list > /etc/apt/sources.list.d/mssql-release.list
+
+# Install SQL Server drivers and extensions
+# RUN apt-get update && ACCEPT_EULA=Y apt-get install -y \
+#     msodbcsql18 \
+#     mssql-tools \
+#     unixodbc-dev \
+#     && pecl install sqlsrv pdo_sqlsrv \
+#     && docker-php-ext-enable sqlsrv pdo_sqlsrv
+
+# Clean up
+RUN apt-get clean && rm -rf /var/lib/apt/lists/*

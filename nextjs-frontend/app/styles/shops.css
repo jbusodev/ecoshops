@@ -1,0 +1,12 @@
+.divider-after {
+  position: relative;
+  margin-right: 10px;
+}
+
+.divider-after:after {
+  @apply absolute border-l border-gray-400;
+  content: "";
+  right: -10px;
+  height: 80%;
+  top: 10%;
+}

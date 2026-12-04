@@ -1,0 +1,49 @@
+/storage/*.key
+/public/storage
+/storage/*.key
+/vendor
+/nginx/templates/*
+.env*
+!.env.example
+.phpunit.cache
+.phpunit.result.cache
+docker-compose.yml
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+npm-debug.log
+/.idea
+/.vscode
+node_modules
+package-lock.json
+
+
+# WordPress related
+
+# Core
+#
+# Note: if you want to stage/commit WP core files
+# you can delete this whole section/until Configuration.
+/wp-admin/
+/wp-content/*.php
+/wp-content/debug.log
+/wp-content/languages
+/wp-content/themes
+/wp-content/upgrade
+/wp-content/plugins/*
+/wp-content/plugins/aksimet/readme.*
+/wp-content/plugins/locishop-wp/vendor
+
+!/wp-content/plugins/locishop-wp
+/wp-includes/
+/index.php
+/license.txt
+/readme.html
+/wp-*.php
+/xmlrpc.php
+
+# Configuration
+wp-config.php
+
+# Uploads
+/wp-content/uploads/

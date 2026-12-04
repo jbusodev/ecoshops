@@ -1,0 +1,23 @@
+/* Leaflet shop markers (see ShopsMap.tsx) */
+.custom-marker,
+.center-marker,
+.location-marker {
+  background: transparent;
+  border: none;
+}
+
+.pin-img {
+  display: none;
+}
+
+.custom-marker:hover .pin-img {
+  display: block;
+}
+
+.custom-marker:hover .custom-pin-icon {
+  display: none;
+}
+
+.center-marker {
+  color: #1f2937;
+}

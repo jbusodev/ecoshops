@@ -1,0 +1,45 @@
+# --- Repository-wide -------------------------------------------------------------------------
+node_modules/
+.DS_Store
+Thumbs.db
+*.pem
+*.key
+*.bak
+*.old
+*.log
+.idea/
+.vscode/
+.claude/
+
+# Environment files: only the documented examples are published
+.env*
+!.env.example
+
+# Legacy Ionic/Vue app (superseded by nextjs-frontend)
+/frontend/
+
+# --- Next.js frontend ------------------------------------------------------------------------
+/nextjs-frontend/.next/
+/nextjs-frontend/out/
+/nextjs-frontend/next-env.d.ts
+/nextjs-frontend/*.tsbuildinfo
+
+# --- Laravel / WordPress backend -------------------------------------------------------------
+/backend/vendor/
+/backend/bootstrap/cache/*
+!/backend/bootstrap/cache/.gitignore
+/backend/public/storage
+/backend/public/info.php
+# Private data: real users and businesses
+/backend/database/seeders/sql/
+/backend/public/images/shops/
+/backend/public/images/products/
+# WordPress core, stock themes/plugins, uploads and secrets
+/backend/wp-config.php
+/backend/wp-content/uploads/
+/backend/wp-content/themes/
+/backend/wp-content/upgrade/
+/backend/wp-content/languages/
+/backend/wp-content/plugins/akismet/
+/backend/wp-content/plugins/hello.php
+/backend/wp-content/*.log

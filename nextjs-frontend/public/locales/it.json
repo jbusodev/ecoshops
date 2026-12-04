@@ -1,0 +1,675 @@
+{
+    "CookieConsent": {
+        "preferences": "Preferenze dei cookie",
+        "types": {
+            "necessary-title": "Necessari",
+            "necessary-description": "Questi cookie sono necessari per funzionalità essenziali come l'integrazione di Google Maps e l'autenticazione. Non possono essere disabilitati.",
+            "analytics-title": "Analitica",
+            "analytics-description": "Questi cookie ci aiutano a capire come i visitatori interagiscono con il nostro sito web. Puoi disabilitare questi cookie."
+        },
+        "save": "Salva selezionati",
+        "accept": "Accetta tutti"
+    },
+    "HomePage": {
+        "title": "Prodotti locali direttamente sulla tua tavola!",
+        "cta": "Scopri i contadini e i produttori nella tua zona",
+        "address-label": "Indirizzo",
+        "address-placeholder": "Inserisci l'indirizzo",
+        "pick-address": "Inserisci l'indirizzo",
+        "addressNotice": "Se lasciato vuoto, la mappa sarà centrata su Neuchâtel, Svizzera.",
+        "pickonmap": "Seleziona sulla mappa",
+        "toshops": "Mostra negozi nelle vicinanze",
+        "position-title": "Usa la mia posizione",
+        "shopsNb": "Produttori locali",
+        "usersNb": "Clienti soddisfatti",
+        "countriesNb": "Paesi rappresentati",
+        "previous": "Precedente",
+        "next": "Successivo",
+        "steps": {
+            "discoverFarmers": {
+                "title": "Scopri i contadini locali",
+                "description": "Esplora la nostra piattaforma per connetterti con i contadini locali nella tua zona. Ottieni prodotti freschi e supporta la tua comunità locale."
+            },
+            "findPopUps": {
+                "title": "Trova i pop-up self-service",
+                "description": "Trova negozi pop-up self-service nelle vicinanze che offrono prodotti freschi e biologici direttamente dalle fattorie locali."
+            },
+            "addShops": {
+                "title": "Aggiungi negozi o fattorie mancanti",
+                "description": "Aiuta a far crescere la piattaforma aggiungendo negozi o fattorie che non sono ancora elencati. Iscrivetevi e contribuite ad aiutare le persone a trovare le sedi nella loro zona."
+            }
+        }
+    },
+    "ShopsPage": {
+        "metaTitle": "EcoShops - Mappa",
+        "metaDescription": "Scopri negozi locali, contadini e prodotti in pop-up. Contribuisci a EcoShops aggiungendo nuovi negozi e modificando quelli esistenti che non sono stati rivendicati.",
+        "metaTitleAddShop": "EcoShops - Aggiungi",
+        "metaDescriptionAddShop": "Aggiungi una nuova fattoria, un mercato temporaneo o un negozio locale a EcoShops.",
+        "results": "risultati",
+        "noResults": "Nessun negozio corrisponde a questi criteri.",
+        "for": "per",
+        "filter": "Filtro",
+        "filters": {
+            "category": "Categoria",
+            "type": "Tipo di negozio"
+        },
+        "categories": {
+            "vegetable": "Verdure",
+            "dairy-products": "Prodotti lattiero-caseari",
+            "protein": "Carne & Pesce",
+            "alcohol": "Alcol",
+            "groceries": "Alimentari",
+            "plants": "Piante",
+            "health": "Salute",
+            "craftsmanship": "Artigianato",
+            "peer-to-peer": "Seconda mano"
+        },
+        "moreBadge": "altro",
+        "types": {
+            "self-service": "Self-Service",
+            "presence": "Presenza"
+        },
+        "back-button": "Torna ai negozi",
+        "products": "Prodotti",
+        "noProducts": "Questo negozio non ha ancora prodotti elencati.",
+        "loginText": "Accedi",
+        "loginCTA": "per aggiungere prodotti",
+        "add-button": "Aggiungi un negozio",
+        "verifyEmailPre": "Per favore",
+        "verifyEmail": "verifica la tua email",
+        "verifyEmailPost": "per aggiungere un negozio.",
+        "toShopWebsite": "Visita il sito del negozio",
+        "contactOwner": "Contatta il proprietario",
+        "addToShop": "Aggiungi al negozio",
+        "claimShop": "Sono il proprietario",
+        "unclaimShop": "Non sono più il proprietario",
+        "cancel": "Annulla",
+        "reportReason": "Perché vuoi segnalare questo negozio?",
+        "reasons": {
+            "impersonification": "Proprietario errato",
+            "fake": "Negozio falso",
+            "other": "Altro"
+        },
+        "reportRemark": "Commenti aggiuntivi",
+        "mandatoryRemark": "Si prega di specificare se si 'Altro'.",
+        "report": "Segnala",
+        "reporting": "Segnalazione in corso...",
+        "save": "Salva",
+        "saving": "Salvataggio in corso...",
+        "labels": {
+            "name": "Nome del negozio",
+            "type": "Tipo di negozio",
+            "categories": "Categorie",
+            "description": "Descrizione",
+            "address": "Indirizzo",
+            "country": "Paese",
+            "openingHours": "Orari di apertura",
+            "phone": "Telefono",
+            "website": "Sito web",
+            "reason": "Motivo"
+        },
+        "placeholder": {
+            "categories": "Seleziona le categorie...",
+            "zip": "CAP",
+            "city": "Città",
+            "openingHours": "Lunedì: 9:00 - 17:00, 7/7,..."
+        }
+    },
+    "Map": {
+        "confirmLocation": "Conferma",
+        "categories": {
+            "vegetable": "Verdure",
+            "dairy-products": "Prodotti lattiero-caseari",
+            "protein": "Carne & Pesce",
+            "alcohol": "Alcol",
+            "groceries": "Alimentari",
+            "plants": "Piante",
+            "health": "Salute",
+            "craftsmanship": "Artigianato",
+            "peer-to-peer": "Seconda mano"
+        }
+    },
+    "Search": {
+        "searchplaceholder": "Cerca negozi o prodotti..."
+    },
+    "Menu": {
+        "find": "Trova",
+        "info": "Informazioni",
+        "profile": "Il mio profilo",
+        "newsletter": "Newsletter",
+        "login": "Accedi",
+        "signup": "Iscriviti",
+        "logout": "Esci"
+    },
+    "Footer": {
+        "aboutus-title": "Informazioni",
+        "aboutus-text": "EcoShops ti aiuta a trovare produttori locali, negozi in fattoria e bancarelle self-service vicino a te. Un progetto portfolio.",
+        "aboutus-made": "Creato con ",
+        "quicklinks": "Link rapidi",
+        "links": {
+            "faq": "FAQ",
+            "charter": "Carta",
+            "privacyPolicy": "Politica sulla privacy & Termini di utilizzo",
+            "about": "Il progetto",
+            "source": "Codice sorgente"
+        },
+        "legal": "Legale",
+        "stay-uptodate": "Rimani aggiornato",
+        "newsletter-text": "Iscriviti alla nostra newsletter per le ultime novità.",
+        "email-placeholder": "Inserisci la tua email",
+        "signup-newsletter": "Iscriviti",
+        "nospam-disclaimer": "No spam.",
+        "copyright": "EcoShops · progetto portfolio di jbusodev."
+    },
+    "Validation": {
+        "required": "Per favore, compila questo campo.",
+        "requiredSelect": "Per favore, scegli un'opzione.",
+        "requiredMultiSelect": "Seleziona almeno un'opzione.",
+        "authRequired": "Devi essere connesso per eseguire questa azione.",
+        "imageFormat": "Sono accettate solo immagini nei formati JPEG, PNG, GIF e WebP.",
+        "invalidLink": "Link non valido. Per favore, riprova.",
+        "phoneFormat": "Numero di telefono non valido.",
+        "lowerValue": "Per favore, scegli un valore più piccolo.",
+        "labels": {
+            "price": "Prezzo"
+        },
+        "string": {
+            "locale": "Lingua non valida. Supportate: {locales}.",
+            "email": "Per favore, inserisci un indirizzo email valido.",
+            "min": "Deve contenere almeno 8 caratteri.",
+            "max": "Non deve superare {max} caratteri.",
+            "regex": "Formato non valido."
+        },
+        "password": {
+            "incorrect": "Password errata.",
+            "min": "La password deve contenere almeno 8 caratteri.",
+            "case": "La password deve contenere almeno 1 maiuscola e 1 minuscola.",
+            "number": "La password deve contenere almeno 1 numero.",
+            "special": "La password deve contenere almeno 1 carattere speciale.",
+            "mismatch": "Le password non corrispondono."
+        },
+        "number": {
+            "higher": "Deve essere superiore a ''{than}''."
+        },
+        "images": {
+            "max": "Massimo {count} immagine{count, plural, one {} other {i}}."
+        }
+    },
+    "Login": {
+        "title": "Bentornato",
+        "cta": "Inserisci la tua email per accedere al tuo account",
+        "labels": {
+            "email": "Email",
+            "password": "Password"
+        },
+        "email-placeholder": "nome@esempio.com",
+        "password-placeholder": "Inserisci la tua password",
+        "forgot-password": "Password dimenticata?",
+        "remember": "Mantienimi connesso",
+        "signin": "Accedi",
+        "signingin": "Accedendo...",
+        "processing": "Elaborazione...",
+        "alt-login": "Oppure continua con",
+        "google-login": "Accedi con Google",
+        "noaccount-signup": "Non hai un account? Registrati",
+        "close": "Chiudi",
+        "string": {
+            "email": "Per favore, inserisci un indirizzo email valido.",
+            "min": "Deve contenere almeno 8 caratteri.",
+            "max": "Non deve superare {max} caratteri.",
+            "regex": "Formato non valido."
+        },
+        "password": {
+            "incorrect": "Password errata.",
+            "min": "La password deve contenere almeno 8 caratteri.",
+            "case": "La password deve contenere almeno 1 maiuscola e 1 minuscola.",
+            "number": "La password deve contenere almeno 1 numero.",
+            "special": "La password deve contenere almeno 1 carattere speciale.",
+            "mismatch": "Le password non corrispondono."
+        },
+        "demoAccount": "Account demo: {email} / {password}",
+        "useDemoAccount": "Usa l'account demo"
+    },
+    "SuccessAlert": {
+        "messageEmail": "Una e-mail è stata inviata al tuo indirizzo. Controlla la tua posta elettronica.",
+        "messagePasswordReset": "La tua password è stata reimpostata con successo!",
+        "connect": "Puoi <link>accedere</link>.",
+        "close": "Chiudi"
+    },
+    "Select": {
+        "default": "Seleziona",
+        "politeness": {
+            "madam": "Signora",
+            "mister": "Signore",
+            "not-say": "Preferisco non dire"
+        },
+        "languages": {
+            "de": "Tedesco",
+            "en": "Inglese",
+            "fr": "Francese",
+            "it": "Italiano"
+        }
+    },
+    "Register": {
+        "login": "Accedi",
+        "close": "Chiudi",
+        "signup": "Registrati",
+        "register": "Registrati",
+        "cta": "Registrati per un account EcoShops per aggiungere e modificare negozi",
+        "labels": {
+            "politeness": "Cortesia",
+            "firstname": "Nome",
+            "lastname": "Cognome",
+            "email": "Email",
+            "password": "Password",
+            "phone": "Telefono"
+        },
+        "placeholder": {
+            "firstname": "Inserisci il tuo nome",
+            "lastname": "Inserisci il tuo cognome",
+            "password": "Scegli una password",
+            "phone": "Telefono con prefisso"
+        },
+        "processing": "Elaborazione...",
+        "altLogin": "Oppure continua con",
+        "google": "Accedi con Google",
+        "haveAccount": "Hai già un account? Accedi"
+    },
+    "NotFound": {
+        "404": "404",
+        "text": "Ops! Non siamo riusciti a trovare la pagina che cercavi. <br></br>Ma ci sono molti agricoltori e negozi locali che ti aspettano!",
+        "linkShops": "Torna ai Negozi",
+        "linkHome": "Torna alla Home",
+        "image-alt": "Illustrazione di una mappa e una spilla persa"
+    },
+    "NewShop": {
+        "backButton": "Torna ai Negozi",
+        "returning": "Ritorno in corso...",
+        "headline": "Nuovo negozio",
+        "images": "Immagini",
+        "details": "Dettagli",
+        "form": {
+            "name": "Nome del negozio",
+            "shopType": "Tipo di negozio",
+            "label": "Fatto a mano, bio,...",
+            "categories": "Seleziona le categorie del negozio",
+            "description": "Descrizione",
+            "postcode": "Codice postale",
+            "city": "Città",
+            "region": "Canton o regione",
+            "country": "Paese",
+            "openingHours": "Orari di apertura: es. Lunedì: 9pm - 5pm",
+            "phone": "Numero di telefono",
+            "website": "Sito web"
+        },
+        "notice": {
+            "address": "La tua posizione, un indirizzo o direttamente sulla mappa."
+        },
+        "types": {
+            "self-service": "Self-Service",
+            "presence": "Presenza"
+        },
+        "categories": {
+            "vegetable": "Verdure",
+            "dairy-products": "Prodotti lattiero-caseari",
+            "protein": "Carne & Pesce",
+            "alcohol": "Alcol",
+            "groceries": "Alimentari",
+            "plants": "Piante",
+            "health": "Salute",
+            "craftsmanship": "Artigianato",
+            "peer-to-peer": "Seconda mano"
+        },
+        "verifyShop": "Verifica",
+        "verifying": "Verifica in corso...",
+        "verifyInfo": "Puoi verificare se un'azienda è registrata con questo nome per autocompletare i campi.",
+        "verifyDisclaimer": "Se esistono aziende con nomi simili, potrebbe essere necessario correggere i valori.",
+        "ownerCheck": "Sono il proprietario del negozio",
+        "saveButton": "Salva",
+        "saving": "Salvataggio...",
+        "shopAdded": "Nuovo negozio creato con successo.",
+        "addAnotherShop": "Aggiungi un altro",
+        "toNewShop": "Al nuovo negozio",
+        "verifyDemo": "Demo: la verifica nel registro di commercio (CRIF) è disattivata."
+    },
+    "Images": {
+        "dragdrop": "Trascina e rilascia le immagini qui o",
+        "browseImages": "sfoglia",
+        "acceptsImages": "Accetta immagini JPG, PNG, GIF e WEBP.",
+        "of": "di",
+        "imagesSelected": "immagini selezionate."
+    },
+    "Products": {
+        "required": "Per favore, compila questo campo.",
+        "imageFormat": "Sono accettate solo immagini jpeg, png, gif e webp.",
+        "lowerValue": "Per favore, scegli un valore inferiore.",
+        "string": {
+            "max": "Non deve superare {max} caratteri."
+        },
+        "images": {
+            "max": "Massimo {count} immagine{count, plural, one {} other {s}}."
+        },
+        "number": {
+            "higher": "Deve essere maggiore di ''{than}''."
+        },
+        "addProducts": "Aggiungi Prodotti",
+        "verifyEmailPre": "Per favore",
+        "verifyEmail": "verifica la tua email",
+        "verifyEmailPost": "per aggiungere prodotti.",
+        "labels": {
+            "name": "Nome del Prodotto",
+            "description": "Descrizione",
+            "price": "Prezzo",
+            "price_max": "Prezzo massimo",
+            "unit": "Unità",
+            "available": "Disponibilità",
+            "images": "Immagini del Prodotto"
+        },
+        "placeholder": {
+            "name": "Inserisci il nome del prodotto",
+            "description": "Inserisci la descrizione del prodotto",
+            "price": "0.00",
+            "price_max": "0.00 (opzionale)",
+            "unit": "kg, l, PCS,...",
+            "available": "0 o più"
+        },
+        "addProductButton": "Aggiungi Prodotto",
+        "cancelButton": "Torna indietro",
+        "delete": "Elimina",
+        "modify": "Modifica",
+        "confirmButton": "Conferma",
+        "save": "Salva",
+        "saving": "Salvataggio...",
+        "authRequired": "Devi essere loggato per eseguire questa azione.",
+        "confirmDelete": "Vuoi davvero eliminare questo prodotto?",
+        "ownerRequired": "Solo il proprietario può eseguire questa azione.",
+        "productCreateSuccess": "Prodotto creato con successo.",
+        "productUpdateSuccess": "Prodotto aggiornato con successo.",
+        "productDeleteSuccess": "Prodotto eliminato con successo."
+    },
+    "ShopsActions": {
+        "required": "Si prega di compilare questo campo.",
+        "requiredSelect": "Si prega di scegliere un'opzione.",
+        "requiredMultiSelect": "Seleziona almeno un'opzione.",
+        "imageFormat": "Sono accettate solo immagini nei formati JPEG, PNG, GIF e WEBP.",
+        "phoneFormat": "Numero di telefono non valido.",
+        "lowerValue": "Si prega di scegliere un valore inferiore.",
+        "string": {
+            "max": "Non deve superare {max} caratteri."
+        },
+        "images": {
+            "max": "Massimo {count} immagine{count, plural, one {} other {i}}."
+        },
+        "authRequired": "Devi essere connesso per eseguire questa azione.",
+        "mandatoryRemark": "Si prega di specificare se si 'Altro'.",
+        "reportSent": "Grazie per la tua segnalazione! Se c'è un abuso, {action}",
+        "reportActions": {
+            "impersonification": "il proprietario di questo negozio verrà rimosso.",
+            "fake": "questo negozio verrà eliminato.",
+            "other": "verrà intrapresa l'azione appropriata."
+        }
+    },
+    "ProfileActions": {
+        "required": "Si prega di compilare questo campo.",
+        "requiredSelect": "Si prega di scegliere un'opzione.",
+        "string": {
+            "max": "Non deve superare {max} caratteri.",
+            "locale": "Locale non valido. Supportato: {locales}."
+        },
+        "authRequired": "Devi essere connesso per eseguire questa azione.",
+        "deletedUserSuccess": "Utente eliminato con successo! Reindirizzamento..."
+    },
+    "ProfilePage": {
+        "myaccount": "Il mio account",
+        "editProfile": "Modifica profilo",
+        "verifiedStatus": "Il tuo account non è verificato.",
+        "sendVerifyEmail": "Ricevi un'email di verifica",
+        "info": "Informazioni sull'account",
+        "preferences": "Preferenze",
+        "locale": "lingua",
+        "labels": {
+            "politeness": "Cortesia:",
+            "phone": "Telefono:",
+            "email": "Email:",
+            "company": "Azienda:",
+            "address": "Indirizzo:",
+            "postCity": "Codice postale - Città:",
+            "state": "Canton o regione:",
+            "country": "Paese:",
+            "locale": "Lingua delle notifiche: "
+        },
+        "placeholder": {
+            "fullname": "Inserisci il tuo nome completo",
+            "email": "Inserisci la tua email",
+            "address": "Inserisci il tuo indirizzo",
+            "company": "Inserisci la tua azienda",
+            "zip": "Inserisci il tuo codice postale",
+            "city": "Inserisci la tua città",
+            "state": "Inserisci la tua regione",
+            "country": "Inserisci il tuo paese"
+        },
+        "languages": {
+            "de": "Tedesco",
+            "en": "Inglese",
+            "fr": "Francese",
+            "it": "Italiano"
+        },
+        "deleteAccount": "Elimina il tuo account:",
+        "deletePermanently": "Elimina definitivamente",
+        "confirmDelete": "Sei sicuro di voler eliminare il tuo account? <important>Questa azione è irreversibile</important>.<br></br>Tutti i negozi di cui sei proprietario saranno disassegnati e verrai reindirizzato all'elenco dei negozi.",
+        "myShops": "I miei negozi",
+        "approvalBadge": "In attesa di approvazione",
+        "noShops": "Non hai ancora negozi.",
+        "addShop": "Aggiungi un negozio",
+        "toAddShop": "Per aggiungere un negozio:",
+        "verifyEmail": "Verifica la tua email",
+        "cancelButton": "Annulla",
+        "confirmButton": "Elimina profilo",
+        "deleting": "Eliminazione in corso...",
+        "saveButton": "Salva",
+        "saving": "Salvataggio...",
+        "profileUpdateSuccess": "Profilo aggiornato con successo.",
+        "localeUpdateSuccess": "Lingua preferita aggiornata con successo."
+    },
+    "PasswordResetPage": {
+        "page_title": "Reimposta password",
+        "description": "Inserisci la tua email per ricevere un link per reimpostare la password.",
+        "reset_description": "Scegli una nuova password e confermala per reimpostarla.",
+        "labels": {
+            "email": "Email",
+            "password": "Password"
+        },
+        "placeholder": {
+            "password": "Scegli una nuova password",
+            "password_confirm": "Conferma la tua nuova password"
+        },
+        "invalidLink": "Questo link è scaduto o non è valido.",
+        "sendLink": "Invia link",
+        "sendNewLink": "Invia nuovo link",
+        "processing": "Elaborazione in corso...",
+        "resetPassword": "Reimposta password",
+        "backLogin": "Torna al login",
+        "noAccountSignup": "Nessun account? Registrati",
+        "close": "Chiudi"
+    },
+    "Password": {
+        "forgottenPassword": "Hai dimenticato la password?",
+        "placeholder": {
+            "password_confirm": "Conferma la tua nuova password"
+        }
+    },
+    "Auth": {
+        "required": "Per favore, compila questo campo.",
+        "invalidLink": "Link non valido. Per favore riprova.",
+        "wrongUser": "Nessun utente trovato con queste credenziali.",
+        "string": {
+            "email": "Per favore, inserisci un indirizzo email valido.",
+            "min": "Deve contenere almeno 8 caratteri.",
+            "max": "Non deve superare {max} caratteri.",
+            "regex": "Formato non valido."
+        },
+        "password": {
+            "incorrect": "Password errata.",
+            "min": "La password deve contenere almeno 8 caratteri.",
+            "case": "La password deve contenere almeno 1 maiuscola e 1 minuscola.",
+            "number": "La password deve contenere almeno 1 numero.",
+            "special": "La password deve contenere almeno 1 carattere speciale.",
+            "mismatch": "Le password non corrispondono."
+        },
+        "registerSuccess": "Account creato con successo. Riceverai un'email per verificare il tuo account.",
+        "passwordLinkSuccess": "Una e-mail è stata inviata al tuo indirizzo. Controlla la tua casella di posta.",
+        "passwordResetSuccess": "Password reimpostata con successo.",
+        "loginSuccess": "Accesso effettuato con successo. Reindirizzamento..."
+    },
+    "VerifyEmail": {
+        "required": "Per favore, compila questo campo.",
+        "invalidLink": "Link non valido.",
+        "expiredLink": "Questo link è scaduto o non valido.",
+        "loginRequired": "Devi effettuare il login per fare ciò.",
+        "string": {
+            "email": "Per favore, inserisci un indirizzo email valido.",
+            "min": "Deve contenere almeno 8 caratteri.",
+            "max": "Non deve superare {max} caratteri.",
+            "regex": "Formato non valido."
+        },
+        "password": {
+            "incorrect": "Password errata.",
+            "min": "La password deve contenere almeno 8 caratteri.",
+            "case": "La password deve contenere almeno 1 maiuscola e 1 minuscola.",
+            "number": "La password deve contenere almeno 1 numero.",
+            "special": "La password deve contenere almeno 1 carattere speciale.",
+            "mismatch": "Le password non corrispondono."
+        }
+    },
+    "FAQPage": {
+        "metaTitle": "EcoShops - FAQ",
+        "title": "Domande Frequenti",
+        "description": "Domande comuni e risposte su EcoShops",
+        "what-is": "A cosa serve EcoShops?",
+        "what-is-answer": "È una piattaforma comunitaria tra produttori, artigiani e consumatori per promuovere il commercio locale.",
+        "is-free": "EcoShops è gratuito?",
+        "is-free-answer": "Sì, gratuito sia per acquirenti che per venditori.",
+        "categories": "Quali sono le categorie disponibili su EcoShops?",
+        "category-fruits-vegetables": "Frutta e verdura",
+        "category-dairy-eggs": "Latticini, uova",
+        "category-meat-fish": "Carne e pesce",
+        "category-drinks": "Bevande",
+        "category-grocery": "Generi alimentari",
+        "category-flowers-plants": "Fiori, piante",
+        "category-body-care": "Cura del corpo e benessere",
+        "category-arts-crafts": "Arti e mestieri",
+        "category-second-hand": "Seconda mano",
+        "demo": "EcoShops è un servizio reale?",
+        "demo-answer": "No. EcoShops è un progetto portfolio: un'app full-stack (Next.js + API Laravel) presentata qui come demo statica. Negozi, prodotti e persone sono fittizi e ciò che crei resta nel tuo browser."
+    },
+    "CharterPage": {
+        "metaTitle": "EcoShops - Carta",
+        "metaDescription": "La carta e i valori di EcoShops",
+        "title": "Carta",
+        "subtitle": "EcoShops collega venditori locali con consumatori attivi",
+        "intro": "Oggi, EcoShops lancia una nuova piattaforma per l'informazione, discussione e condivisione tra produttori-venditori locali e consumatori attivi alla ricerca di prodotti con filiere corte. È un'iniziativa gratuita, in linea con i tempi, e destinata ad espandersi globalmente.",
+        "values_intro": "I servizi che la piattaforma e l'applicazione EcoShops offrono ad entrambe le parti non sarebbero nulla senza i valori che questo sistema intende promuovere, sintetizzati a livello globale nell'idea di \"consumare meglio\" e che ciascuno, a modo suo, nel proprio ambiente di vita, può essere attore di. Questi valori e obiettivi consistono in:",
+        "values": {
+            "promote_local_purchases": "Promuovere gli acquisti di prodotti alimentari e artigianali locali, in modalità self-service sicura o a diretto contatto con i produttori.",
+            "promote_short_circuits": "In questo modo, promuovere circuiti economici brevi, partecipando alla scelta e al supporto di produttori che possano così orientarsi verso un'agricoltura più sostenibile e mestieri regionali.",
+            "support_eco_practices": "Supportare proattivamente pratiche alimentari più rispettose dell'ambiente, adattate alle stagioni e favorendo metodi di produzione tracciabili, e partecipare, con le proprie valutazioni o feedback, al miglioramento costante del proprio ecosistema alimentare e artigianale.",
+            "help_small_producers": "Aiutare piccoli produttori, giardinieri amatoriali o trasformatori di prodotti di qualità e artigiani a poter partecipare a questi circuiti brevi in caso di sovrapproduzione temporanea.",
+            "increase_participation": "Aiutare a diffondere questa capacità di aumentare rapidamente il numero di partecipanti e, in questo modo, generare effetti benefici di scala per tutti, aperti ad altre opzioni utili.",
+            "build_label": "Costruire gradualmente un'etichetta che combini la convergenza dei valori e la qualità dei servizi.",
+            "start_locally": "Partire localmente, ma con la vocazione di diffondere e aiutare a costruire in tutto il continente e anche altrove, uno spirito veramente \"locavore\"."
+        },
+        "conclusion": "Al termine di una fase sperimentale, EcoShops produrrà un regolamento destinato a guidare tutti verso pratiche che siano allo stesso tempo etiche, redditizie e di interesse comune. Opzioni di servizi personalizzati saranno sviluppate lungo il percorso, sulla base delle valutazioni e delle richieste fornite da tutti, produttori, distributori e consumatori. Questa comunicazione \"di campo\" espressa sulla piattaforma e accessibile su ogni interfaccia mobile è di fondamentale importanza per lo sviluppo e il successo collettivo dell'operazione EcoShops.",
+        "footer": "Vieni a condividere i valori comuni sulla tua piattaforma!"
+    },
+    "PrivacyPage": {
+        "metaTitle": "EcoShops - Privacy",
+        "metaDescription": "Cosa fa la demo EcoShops con i tuoi dati.",
+        "title": "Privacy",
+        "intro": "Questa pagina descrive la demo statica ospitata su GitHub Pages.",
+        "sections": {
+            "0": {
+                "title": "I tuoi dati restano nel tuo browser",
+                "description": "Account, negozi, prodotti, foto e segnalazioni che crei sono salvati nel tuo browser (localStorage). Nulla viene inviato a un server EcoShops e non vengono inviate e-mail. Usa «Reimposta» nel banner, o cancella i dati del browser, per eliminarli."
+            },
+            "1": {
+                "title": "Servizi di terze parti",
+                "description": "Le tile della mappa provengono da OpenStreetMap e la ricerca d'indirizzi usa Photon (komoot). Come per ogni sito web, questi servizi ricevono il tuo indirizzo IP e la zona o l'indirizzo richiesti. Il sito è ospitato da GitHub Pages."
+            },
+            "2": {
+                "title": "Posizione",
+                "description": "La tua posizione viene richiesta solo quando clicchi su «Usa la mia posizione» e serve solo a compilare il campo indirizzo."
+            },
+            "3": {
+                "title": "Nessun tracciamento",
+                "description": "La demo non usa né statistiche né cookie pubblicitari."
+            }
+        }
+    },
+    "Verified": {
+        "verifiedOwner": "Proprietario verificato",
+        "verifiedEmail": "Email verificata",
+        "unverifiedEmail": "Email non verificata"
+    },
+    "Edit": {
+        "edit": "Modifica",
+        "verifyEmailPre": "Per favore",
+        "verifyEmail": "verifica la tua email",
+        "verifyEmailPost": "per modificare un negozio."
+    },
+    "Categories": {
+        "vegetable": "Verdure",
+        "dairy-products": "Prodotti lattiero-caseari",
+        "protein": "Carne & Pesce",
+        "alcohol": "Alcol",
+        "groceries": "Alimentari",
+        "plants": "Piante",
+        "health": "Salute",
+        "craftsmanship": "Artigianato",
+        "peer-to-peer": "Da persona a persona"
+    },
+    "Truncator": {
+        "readMore": "Leggi di più",
+        "showLess": "Mostra meno"
+    },
+    "Phone": {
+        "notice": "Numero con prefisso internazionale."
+    },
+    "Demo": {
+        "text": "Demo portfolio: tutti i dati sono fittizi e salvati solo nel tuo browser.",
+        "reset": "Reimposta",
+        "resetConfirm": "Reimpostare i dati della demo? Account, negozi e prodotti creati verranno eliminati.",
+        "close": "Chiudi"
+    },
+    "AboutPage": {
+        "metaTitle": "EcoShops - Il progetto",
+        "metaDescription": "Come è costruito EcoShops: frontend Next.js, API Laravel, MySQL e back-office WordPress headless.",
+        "title": "Il progetto",
+        "intro": "EcoShops è una mappa dei produttori locali: negozi in fattoria, bancarelle self-service, mercati e artigiani. I visitatori trovano cosa si vende vicino a loro e gli utenti registrati aggiungono i negozi mancanti, rivendicano i propri e pubblicano i loro prodotti.",
+        "demoTitle": "Cosa stai guardando",
+        "demo": "Questa è una versione statica del frontend ospitata su GitHub Pages. L'API Laravel è sostituita da un piccolo backend nel browser che risponde alle stesse rotte con dati fittizi e salva le modifiche nel localStorage. Puoi registrarti, accedere (o usare l'account demo), aggiungere un negozio con foto, modificarlo, rivendicare negozi e gestire prodotti.",
+        "featuresTitle": "Funzionalità",
+        "features": {
+            "0": "Mappa e lista dei negozi ordinati per distanza, con ricerca e filtri per categoria",
+            "1": "Pagine negozio con carosello di foto, orari, prodotti e prezzi",
+            "2": "Account: registrazione, accesso, verifica dell'e-mail e reimpostazione della password",
+            "3": "Aggiungere, modificare, rivendicare e segnalare negozi; gestire prodotti con immagini",
+            "4": "Suggerimenti d'indirizzo e scelta della posizione sulla mappa",
+            "5": "Disponibile in francese, tedesco, inglese e italiano",
+            "6": "Layout responsive con divisione lista/mappa ridimensionabile e selettore mappa/lista su mobile"
+        },
+        "stackTitle": "Tecnologie",
+        "stack": {
+            "0": "Frontend: Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS, next-intl, SWR, Zod",
+            "1": "Mappa: Leaflet con tile OpenStreetMap, geocodifica Photon",
+            "2": "Backend (nel repository): API REST Laravel 10 con autenticazione Sanctum, MySQL, upload di immagini, notifiche e-mail",
+            "3": "Back-office: WordPress headless (Corcel) usato dai moderatori per approvare i nuovi negozi",
+            "4": "Demo statica: export statico Next.js, adattatore axios basato su localStorage, GitHub Actions verso GitHub Pages"
+        },
+        "source": "Codice sorgente su GitHub",
+        "github": "https://github.com/jbusodev/ecoshops"
+    },
+    "EmailVerifiedPage": {
+        "verifyEmail": "Verifica la tua casella di posta elettronica.",
+        "resendIn": "Rinvia in"
+    }
+}

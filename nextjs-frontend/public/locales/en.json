@@ -1,0 +1,632 @@
+{
+    "CookieConsent": {
+        "preferences": "Cookie Preferences",
+        "types": {
+            "necessary-title": "Necessary",
+            "necessary-description": "These cookies are required for essential features like Google Maps integration and authentication. They cannot be disabled.",
+            "analytics-title": "Analytics",
+            "analytics-description": "These cookies help us understand how visitors interact with our website. You can disable these cookies."
+        },
+        "save": "Save selected",
+        "accept": "Accept all"
+    },
+    "HomePage": {
+        "title": "Local produce directly to your table!",
+        "cta": "Discover farmers and producers in your area.",
+        "address-label": "Address",
+        "address-placeholder": "Enter Address",
+        "pick-address": "Enter Address",
+        "addressNotice": "If left blank, the map will be centred on Neuchâtel, Switzerland.",
+        "pickonmap": "Pick on map",
+        "toshops": "Show nearby shops",
+        "position-title": "Use my position",
+        "shopsNb": "Local Producers",
+        "usersNb": "Happy Customers",
+        "countriesNb": "Countries represented",
+        "previous": "Previous",
+        "next": "Next",
+        "steps": {
+            "discoverFarmers": {
+                "title": "Discover Local Farmers",
+                "description": "Explore our platform to connect with local farmers in your area. Get fresh produce and support your local community."
+            },
+            "findPopUps": {
+                "title": "Find Self-Service Pop-Ups",
+                "description": "Locate nearby self-service pop-up stores offering fresh, organic products directly from local farms."
+            },
+            "addShops": {
+                "title": "Add Missing Shops or Farms",
+                "description": "Help grow the platform by adding any shops or farms you find that aren't listed yet. Create an account and contribute to helping people find locations in their area."
+            }
+        }
+    },
+    "ShopsPage": {
+        "metaTitle": "EcoShops - Map",
+        "metaDescription": "Discover local shops, farmers and popup produce. Contribute to EcoShops by adding new shops and editing existing ones that are unclaimed.",
+        "metaTitleAddShop": "EcoShops - Add",
+        "metaDescriptionAddShop": "Add a new farm, popup produce or local store location to EcoShops.",
+        "results": "results",
+        "noResults": "No shops correspond to this criteria.",
+        "for": "for",
+        "filter": "Filter",
+        "filters": {
+            "category": "Category",
+            "type": "Shop Type"
+        },
+        "categories": {
+            "vegetable": "Vegetables",
+            "dairy-products": "Dairy Products",
+            "protein": "Meat & Fish",
+            "alcohol": "Alcohol",
+            "groceries": "Groceries",
+            "plants": "Plants",
+            "health": "Health",
+            "craftsmanship": "Craftsmanship",
+            "peer-to-peer": "Second-hand"
+        },
+        "moreBadge": "more",
+        "types": {
+            "self-service": "Self-Service",
+            "presence": "Presence"
+        },
+        "back-button": "Back to Shops",
+        "products": "Products",
+        "noProducts": "This shop has no products listed yet.",
+        "loginText": "Login",
+        "loginCTA": "to add products",
+        "add-button": "Add a shop",
+        "verifyEmailPre": "Please",
+        "verifyEmail": "verify your email",
+        "verifyEmailPost": "to add a shop.",
+        "toShopWebsite": "Visit Shop's website",
+        "contactOwner": "Contact owner",
+        "addToShop": "Add to Shop",
+        "claimShop": "I am the owner",
+        "unclaimShop": "I am no longer the owner",
+        "cancel": "Cancel",
+        "reportReason": "Why do you want to report this shop?",
+        "reasons": {
+            "impersonification": "Wrong owner",
+            "fake": "Fake shop",
+            "other": "Other"
+        },
+        "reportRemark": "Additional Comments",
+        "mandatoryRemark": "Please specify if selecting 'other'.",
+        "report": "Report",
+        "reporting": "Reporting...",
+        "save": "Save",
+        "saving": "Saving...",
+        "labels": {
+            "name": "Shop Name",
+            "type": "Shop Type",
+            "categories": "Categories",
+            "description": "Description",
+            "address": "Address",
+            "country": "Country",
+            "openingHours": "Opening Hours",
+            "phone": "Phone",
+            "website": "Website",
+            "reason": "Reason"
+        },
+        "placeholder": {
+            "categories": "Select categories...",
+            "zip": "Post code",
+            "city": "City",
+            "openingHours": "Monday: 9pm - 5pm, 7/7,..."
+        }
+    },
+    "Map": {
+        "confirmLocation": "Confirm",
+        "categories": {
+            "vegetable": "Vegetables",
+            "dairy-products": "Dairy Products",
+            "protein": "Meat & Fish",
+            "alcohol": "Alcohol",
+            "groceries": "Groceries",
+            "plants": "Plants",
+            "health": "Health",
+            "craftsmanship": "Craftsmanship",
+            "peer-to-peer": "Second-hand"
+        }
+    },
+    "Search": {
+        "searchplaceholder": "Search for shops or products..."
+    },
+    "Menu": {
+        "find": "Find",
+        "info": "Informations",
+        "profile": "My Profile",
+        "newsletter": "Newsletter",
+        "login": "Login",
+        "signup": "Signup",
+        "logout": "Logout"
+    },
+    "Footer": {
+        "aboutus-title": "About",
+        "aboutus-text": "EcoShops helps you find local producers, farm shops and self-service stands near you. A portfolio project.",
+        "aboutus-made": "Made with ",
+        "quicklinks": "Quick Links",
+        "links": {
+            "faq": "FAQ",
+            "charter": "Charter",
+            "privacyPolicy": "Privacy Policy & Terms of Use",
+            "about": "About the project",
+            "source": "Source code"
+        },
+        "legal": "Legal",
+        "stay-uptodate": "Stay up to date",
+        "newsletter-text": "Sign up to our newsletter for the latest news.",
+        "email-placeholder": "Enter your email",
+        "signup-newsletter": "Sign up",
+        "nospam-disclaimer": "No Spam.",
+        "copyright": "EcoShops · portfolio project by jbusodev."
+    },
+    "Validation": {
+        "required": "Please fill in this field.",
+        "requiredSelect": "Please pick an option",
+        "requiredMultiSelect": "Please select at least 1 option",
+        "authRequired": "You must be logged in to perform this action.",
+        "imageFormat": "Only jpeg, png, gif and webp images are accepted.",
+        "invalidLink": "Invalid link. Please try again.",
+        "phoneFormat": "Invalid phone number.",
+        "lowerValue": "Please pick a smaller value.",
+        "labels": {
+            "price": "Price"
+        },
+        "string": {
+            "locale": "Invalid locale. Supported: {locales}.",
+            "email": "Please enter a valid email address.",
+            "min": "Must have at least 8 characters.",
+            "max": "Must not exceed {max} characters.",
+            "regex": "Invalid Format."
+        },
+        "password": {
+            "incorrect": "Incorrect Password.",
+            "min": "Password must include at least 8 characters.",
+            "case": "Password must include at least 1 lowercase & upercase.",
+            "number": "Password must include at least 1 number.",
+            "special": "Password must include at least 1 special character.",
+            "mismatch": "Passwords do not match."
+        },
+        "number": {
+            "higher": "Must be higher than ''{than}''."
+        },
+        "images": {
+            "max": "Maximum {count} image{count, plural, one {} other {s}}."
+        }
+    },
+    "Login": {
+        "title": "Welcome Back",
+        "cta": "Enter your email to sign in to your account",
+        "email": "Email",
+        "email-placeholder": "name@example.com",
+        "labels": {
+            "email": "Email",
+            "password": "Password"
+        },
+        "password-placeholder": "Enter your password",
+        "forgot-password": "Forgotten Password?",
+        "remember": "Keep me logged in",
+        "signin": "Sign In",
+        "signingin": "Signing in...",
+        "processing": "Processing...",
+        "alt-login": "Or Continue with",
+        "google-login": "Login with Google",
+        "noaccount-signup": "Don't have an account? Sign up",
+        "close": "Close",
+        "demoAccount": "Demo account: {email} / {password}",
+        "useDemoAccount": "Use the demo account"
+    },
+    "SuccessAlert": {
+        "messageEmail": "An email was sent to your address. Please check your emails.",
+        "messagePasswordReset": "Your password was reset successfully!",
+        "connect": "You may <link>login</link>.",
+        "close": "Close"
+    },
+    "Select": {
+        "default": "Select",
+        "politeness": {
+            "madam": "Ms.",
+            "mister": "Mr.",
+            "not-say": "Prefer not to say"
+        },
+        "languages": {
+            "de": "German",
+            "en": "English",
+            "fr": "French",
+            "it": "Italian"
+        }
+    },
+    "Register": {
+        "login": "Login",
+        "close": "Close",
+        "signup": "Signup",
+        "register": "Register",
+        "cta": "Register for an EcoShops account to add & modify shops",
+        "labels": {
+            "politeness": "Politeness",
+            "firstname": "First Name",
+            "lastname": "Last Name",
+            "email": "Email",
+            "password": "Password",
+            "phone": "Phone"
+        },
+        "placeholder": {
+            "firstname": "Enter your first name",
+            "lastname": "Enter your last name",
+            "password": "Choose a password",
+            "phone": "Phone with code"
+        },
+        "processing": "Processing...",
+        "altLogin": "Or continue with",
+        "google": "Login with Google",
+        "haveAccount": "Already have an account? Login"
+    },
+    "NotFound": {
+        "404": "404",
+        "text": "Oops! We couldn't find the page you were looking for. <br></br>But there are plenty of local farmers and shops waiting for you!",
+        "linkShops": "Return to Shops",
+        "linkHome": "Return Home",
+        "image-alt": "Illustration of a map and a lost pin"
+    },
+    "NewShop": {
+        "backButton": "Back to Shops",
+        "returning": "Returning...",
+        "headline": "New shop",
+        "images": "Images",
+        "details": "Details",
+        "form": {
+            "name": "Shop Name",
+            "shopType": "shop type",
+            "label": "Handmade, bio,...",
+            "categories": "Select shop categories",
+            "description": "Description",
+            "postcode": "Post Code",
+            "city": "City",
+            "region": "Canton or region",
+            "country": "country",
+            "openingHours": "Opening Hours: i.e. Monday: 9pm - 5pm",
+            "phone": "Phone Number",
+            "website": "Website"
+        },
+        "notice": {
+            "address": "Your position, an address or directly on the map."
+        },
+        "types": {
+            "self-service": "Self-Service",
+            "presence": "Presence"
+        },
+        "categories": {
+            "vegetable": "Vegetables",
+            "dairy-products": "Dairy Products",
+            "protein": "Meat & Fish",
+            "alcohol": "Alcohol",
+            "groceries": "Groceries",
+            "plants": "Plants",
+            "health": "Health",
+            "craftsmanship": "Craftsmanship",
+            "peer-to-peer": "Second-hand"
+        },
+        "verifyShop": "Verify",
+        "verifying": "verifying...",
+        "verifyInfo": "You can check if a company is registered with this name to autocomplete fields.",
+        "verifyDisclaimer": "If there are companies with similar names, it is possible you will have to correct values.",
+        "ownerCheck": "I am the shop owner",
+        "saveButton": "Save",
+        "saving": "Saving...",
+        "shopAdded": "New shop successfully created.",
+        "addAnotherShop": "Add another",
+        "toNewShop": "To the new shop",
+        "verifyDemo": "Demo: the commercial register check (CRIF) is disabled."
+    },
+    "Images": {
+        "dragdrop": "Drag & Drop images here or",
+        "browseImages": "browse",
+        "acceptsImages": "Accepts JPG, PNG, GIF and WEBP images.",
+        "of": "of",
+        "imagesSelected": "images selected."
+    },
+    "Products": {
+        "addProducts": "Add Products",
+        "verifyEmailPre": "Please",
+        "verifyEmail": "verify your email",
+        "verifyEmailPost": "to add products.",
+        "labels": {
+            "name": "Product Name",
+            "description": "Description",
+            "price": "Price",
+            "price_max": "Max price",
+            "unit": "Unit",
+            "available": "Availability",
+            "images": "Product Images"
+        },
+        "placeholder": {
+            "name": "Enter product name",
+            "description": "Enter product description",
+            "price": "0.00",
+            "price_max": "0.00 (optional)",
+            "unit": "kg, l, PCS,...",
+            "available": "0 or more"
+        },
+        "addProductButton": "Add Product",
+        "cancelButton": "Return",
+        "delete": "Delete",
+        "modify": "Edit",
+        "confirmButton": "Confirm",
+        "save": "Save",
+        "saving": "Saving...",
+        "authRequired": "You must be logged in to perform this action.",
+        "confirmDelete": "Do you really want to delete this product?",
+        "ownerRequired": "Only the owner can perform this action.",
+        "productCreateSuccess": "Product created successfully.",
+        "productUpdateSuccess": "Product update successfully.",
+        "productDeleteSuccess": "Product deleted successfully."
+    },
+    "ShopsActions": {
+        "authRequired": "You must be logged in to perform this action.",
+        "mandatoryComment": "Please specify if selecting 'other'.",
+        "reportSent": "Thank you for yuor report! if there is any abuse, {action}",
+        "reportActions": {
+            "impersonification": "the owner of this shop will be removed.",
+            "fake": "this shop will be deleted.",
+            "other": "the appropriate action will be taken."
+        }
+    },
+    "ProfileActions": {
+        "authRequired": "You must be logged in to perform this action.",
+        "deletedUserSuccess": "User deleted successfully! Redirecting..."
+    },
+    "ProfilePage": {
+        "myaccount": "My Account",
+        "editProfile": "Edit Profile",
+        "verifiedStatus": "Your account is not verified.",
+        "sendVerifyEmail": "Recieve a verification email",
+        "info": "Account Information",
+        "preferences": "Preferences",
+        "locale": "language",
+        "labels": {
+            "politeness": "Politeness:",
+            "phone": "Phone:",
+            "email": "Email:",
+            "company": "Company:",
+            "address": "Address:",
+            "postCity": "Postcode - City:",
+            "state": "Canton or region:",
+            "country": "Country:",
+            "locale": "Notifications language: "
+        },
+        "placeholder": {
+            "fullname": "Enter your full name",
+            "email": "Enter your email",
+            "address": "Enter your address",
+            "company": "Enter your company",
+            "zip": "Enter your postal code",
+            "city": "Enter your city",
+            "state": "Enter your canton/region",
+            "country": "Enter your country"
+        },
+        "languages": {
+            "de": "German",
+            "en": "English",
+            "fr": "French",
+            "it": "Italian"
+        },
+        "deleteAccount": "Delete your account:",
+        "deletePermanently": "Delete permanently",
+        "confirmDelete": "Are you sure you want to remove your account? <important>This action is irreversible</important>.<br></br>All shops you may own will be unassigned and you will be redirected to the shop list.",
+        "myShops": "My Shops",
+        "approvalBadge": "Waiting for approval",
+        "noShops": "You dont have any shop yet.",
+        "addShop": "Add a Shop",
+        "toAddShop": "To add a shop:",
+        "verifyEmail": "verify your email",
+        "cancelButton": "Cancel",
+        "confirmButton": "Delete Profile",
+        "deleting": "Deleting...",
+        "saveButton": "Save",
+        "saving": "Saving...",
+        "profileUpdateSuccess": "Profile updated successfully.",
+        "localeUpdateSuccess": "Updated preferred language successfully."
+    },
+    "PasswordResetPage": {
+        "page_title": "Reset Password",
+        "description": "Enter your email and receive a link to reset your password.",
+        "reset_description": "Choose a new password and confirm it to reset it.",
+        "labels": {
+            "email": "Email",
+            "password": "Password"
+        },
+        "placeholder": {
+            "password": "Choose a new password",
+            "password_confirm": "Confirm your new password"
+        },
+        "invalidLink": "This link is either exipred or invalid.",
+        "sendLink": "Send Link",
+        "sendNewLink": "Send New Link",
+        "processing": "Processing...",
+        "resetPassword": "Reset Password",
+        "backLogin": "Back to Login",
+        "noAccountSignup": "No account? Sign up",
+        "close": "Close"
+    },
+    "Password": {
+        "forgottenPassword": "Forgot Password?",
+        "placeholder": {
+            "password_confirm": "Confirm your new password"
+        }
+    },
+    "Auth": {
+        "required": "Please fill in this field.",
+        "invalidLink": "Invalid link. Please try again.",
+        "wrongUser": "No user found with these credentials.",
+        "string": {
+            "email": "Please enter a valid email address.",
+            "min": "Must have at least 8 characters.",
+            "max": "Must not exceed {max} characters.",
+            "regex": "Invalid Format."
+        },
+        "password": {
+            "incorrect": "Incorrect Password.",
+            "min": "Password must include at least 8 characters.",
+            "case": "Password must include at least 1 lowercase & upercase.",
+            "number": "Password must include at least 1 number.",
+            "special": "Password must include at least 1 special character.",
+            "mismatch": "Passwords do not match."
+        },
+        "registerSuccess": "Account created successfully. You will receive an email to verify your account.",
+        "passwordLinkSuccess": "An email has been sent to your address. Please check your inbox.",
+        "passwordResetSuccess": "Password reset successfully.",
+        "loginSuccess": "Successfully logged in. Redirecting..."
+    },
+    "VerifyEmail": {
+        "required": "Please fill in this field.",
+        "invalidLink": "Invalid link. Please try again.",
+        "expiredLink": "This link is either exipred or invalid.",
+        "loginRequired": "You need to login to do that.",
+        "string": {
+            "email": "Please enter a valid email address.",
+            "min": "Must have at least 8 characters.",
+            "max": "Must not exceed {max} characters.",
+            "regex": "Invalid Format."
+        },
+        "password": {
+            "incorrect": "Incorrect Password.",
+            "min": "Password must include at least 8 characters.",
+            "case": "Password must include at least 1 lowercase & upercase.",
+            "number": "Password must include at least 1 number.",
+            "special": "Password must include at least 1 special character.",
+            "mismatch": "Passwords do not match."
+        }
+    },
+    "FAQPage": {
+        "metaTitle": "EcoShops - FAQ",
+        "title": "Frequently Asked Questions",
+        "description": "Common questions and answers about EcoShops",
+        "what-is": "What is EcoShops used for?",
+        "what-is-answer": "It is a community platform between producers, artisans and consumers to promote local trade.",
+        "is-free": "Is EcoShops free?",
+        "is-free-answer": "Yes, free for both buyers and sellers",
+        "categories": "What shop categories are available on EcoShops?",
+        "category-fruits-vegetables": "Fruits and vegetables",
+        "category-dairy-eggs": "Milk products, eggs",
+        "category-meat-fish": "Meat and fish",
+        "category-drinks": "Drinks",
+        "category-grocery": "Grocery",
+        "category-flowers-plants": "Flowers, plants",
+        "category-body-care": "Body care and well-being",
+        "category-arts-crafts": "Arts and crafts",
+        "category-second-hand": "Second hand",
+        "demo": "Is EcoShops a real service?",
+        "demo-answer": "No. EcoShops is a portfolio project: a full-stack app (Next.js + Laravel API) shown here as a static demo. Shops, products and people are fictional, and anything you create stays in your browser."
+    },
+    "CharterPage": {
+        "metaTitle": "EcoShops - Charter",
+        "metaDescription": "The EcoShops charter and values",
+        "title": "Charter",
+        "subtitle": "EcoShops connects local sellers with active consumers",
+        "intro": "Today, EcoShops is launching a new platform for information, discussion and sharing between local producer-sellers and active consumers looking for products with short supply chains. It's a free initiative in keeping with the times, and one which is set to expand globally.",
+        "values_intro": "The services that the EcoShops platform and application provides to both sides would be nothing without the values that this system intends to promote, globally synthesized in the idea of \"better consuming\" and which each one, in its own way, in his own living environment, can be the actor of. These values and objectives consist in:",
+        "values": {
+            "promote_local_purchases": "Promote purchases of local food and craft goods, in secure self-service mode or in direct contact with producers.",
+            "promote_short_circuits": "In this way, promote short economic circuits, by being involved in the choice and support of producers who can thus move towards more sustainable agriculture and regional crafts.",
+            "support_eco_practices": "Pro-actively support food practices that are more respectful of the environment, adapted according to the seasons and favoring ways of producing that can be traced, and participate, through its assessments or feedback, in the constant improvement of its food and craft ecosystem.",
+            "help_small_producers": "Help small producers, amateur gardeners or processors of quality products and artisans to be able to participate in these short circuits in the event of temporary overproduction.",
+            "increase_participation": "Help disseminate this capacity to rapidly increase the number of participants and thereby bring about beneficial scale effects to all, open to other useful options.",
+            "build_label": "Build in stages a label combining convergence of values and quality of services.",
+            "start_locally": "Start locally, but with the vocation of spreading and helping build throughout the continent and even elsewhere, a truly \"locavore\" spirit."
+        },
+        "conclusion": "At the end of an experimental phase, EcoShops will produce a regulation post intended to guide everyone towards practices that are at the same time ethical, profitable and of common interest. Additional personalized service options will be developed along the way, on the basis of the assessments and requests provided by all, producers, distributors and consumers. This \"field\" communication expressed on the platform and accessible on each mobile interface is of paramount importance for the development and collective success of the EcoShops operation.",
+        "footer": "Come and share common values on your platform!"
+    },
+    "PrivacyPage": {
+        "metaTitle": "EcoShops - Privacy",
+        "metaDescription": "What the EcoShops demo does with your data.",
+        "title": "Privacy",
+        "intro": "This page describes the static demo hosted on GitHub Pages.",
+        "sections": {
+            "0": {
+                "title": "Your data stays in your browser",
+                "description": "Accounts, shops, products, pictures and reports you create are saved in your browser (localStorage). Nothing is sent to an EcoShops server, and no emails are sent. Use \"Reset\" in the banner, or clear your browser data, to delete them."
+            },
+            "1": {
+                "title": "Third-party services",
+                "description": "Map tiles are loaded from OpenStreetMap and address search uses Photon (komoot). Like any website, these services receive your IP address and the map area or address you request. The site itself is hosted by GitHub Pages."
+            },
+            "2": {
+                "title": "Location",
+                "description": "Your position is only requested when you click \"Use my position\", and is only used to fill in the address field."
+            },
+            "3": {
+                "title": "No tracking",
+                "description": "The demo uses no analytics and no advertising cookies."
+            }
+        }
+    },
+    "Verified": {
+        "verifiedOwner": "Verified Owner",
+        "verifiedEmail": "Verified Email",
+        "unverifiedEmail": "Unverified Email"
+    },
+    "Edit": {
+        "edit": "Edit",
+        "verifyEmailPre": "Please",
+        "verifyEmail": "verify your email",
+        "verifyEmailPost": "to edit a shop."
+    },
+    "Categories": {
+        "vegetable": "Vegetables",
+        "dairy-products": "Dairy Products",
+        "protein": "Meat & Fish",
+        "alcohol": "Alcohol",
+        "groceries": "Groceries",
+        "plants": "Plants",
+        "health": "Health",
+        "craftsmanship": "Craftsmanship",
+        "peer-to-peer": "Peer-to-peer"
+    },
+    "Truncator": {
+        "readMore": "Read more",
+        "showLess": "Show less"
+    },
+    "Phone": {
+        "notice": "Phone number with country code."
+    },
+    "Demo": {
+        "text": "Portfolio demo: all data is fictional and stored only in your browser.",
+        "reset": "Reset",
+        "resetConfirm": "Reset the demo data? Accounts, shops and products you created will be deleted.",
+        "close": "Close"
+    },
+    "AboutPage": {
+        "metaTitle": "EcoShops - About the project",
+        "metaDescription": "How EcoShops is built: Next.js frontend, Laravel API, MySQL and a headless WordPress back-office.",
+        "title": "About the project",
+        "intro": "EcoShops is a map of local producers: farm shops, self-service stands, markets and craftspeople. Visitors find what is sold near them, and registered users add missing shops, claim the ones they own and list their products.",
+        "demoTitle": "What you are looking at",
+        "demo": "This is a static build of the frontend, hosted on GitHub Pages. The Laravel API is replaced by a small in-browser backend that answers the same routes from fictional seed data and saves your changes in localStorage. You can register, log in (or use the demo account), add a shop with pictures, edit it, claim shops and manage products.",
+        "featuresTitle": "Features",
+        "features": {
+            "0": "Map and list of shops, sorted by distance, with search and category filters",
+            "1": "Shop pages with photo carousel, opening hours, products and prices",
+            "2": "Accounts: registration, login, email verification and password reset",
+            "3": "Add, edit, claim and report shops; manage products with images",
+            "4": "Address autocomplete and \"pick on map\" location",
+            "5": "Available in French, German, English and Italian",
+            "6": "Responsive layout with a resizable list/map split and a mobile map/list toggle"
+        },
+        "stackTitle": "Tech stack",
+        "stack": {
+            "0": "Frontend: Next.js 15 (App Router), React 19, TypeScript, Tailwind CSS, next-intl, SWR, Zod",
+            "1": "Map: Leaflet with OpenStreetMap tiles, Photon geocoding",
+            "2": "Backend (in the repository): Laravel 10 REST API with Sanctum session/token auth, MySQL, image uploads, email notifications",
+            "3": "Back-office: headless WordPress (Corcel) used by moderators to approve new shops",
+            "4": "Static demo: Next.js static export, axios adapter backed by localStorage, GitHub Actions to GitHub Pages"
+        },
+        "source": "Source code on GitHub",
+        "github": "https://github.com/jbusodev/ecoshops"
+    },
+    "EmailVerifiedPage": {
+        "verifyEmail": "Check your email inbox.",
+        "resendIn": "Resend in"
+    }
+}

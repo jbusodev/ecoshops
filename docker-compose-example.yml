@@ -1,0 +1,101 @@
+services:
+    mysql:
+        image: 'mysql/mysql-server:8.0'
+        command: --max_allowed_packet=32505856
+        container_name: ecoshops-db
+        restart: unless-stopped
+        ports:
+            - '${FORWARD_DB_PORT:-3306}:3306'
+        environment:
+            MYSQL_ROOT_PASSWORD: '${DB_PASSWORD}'
+            MYSQL_TIMEZONE: Europe/Zurich
+            MYSQL_ROOT_HOST: '%'
+            MYSQL_DATABASE: '${DB_DATABASE}'
+            MYSQL_USER: '${DB_USERNAME}'
+            MYSQL_PASSWORD: '${DB_PASSWORD}'
+            MYSQL_ALLOW_EMPTY_PASSWORD: 1
+        volumes:
+            - 'sail-mysql:/var/lib/mysql'
+        networks:
+            - backend_net
+        healthcheck:
+            test:
+                - CMD
+                - mysqladmin
+                - ping
+                - '-p${DB_PASSWORD}'
+            retries: 3
+            timeout: 5s
+    laravel:
+        build:
+            context: './backend/vendor/laravel/sail/runtimes/8.3'
+            dockerfile: Dockerfile
+            args:
+                WWWGROUP: '${WWWGROUP}'
+        image: 'sail-8.3/app'
+        container_name: ecoshops-backend
+        restart: unless-stopped
+        extra_hosts:
+            - 'host.docker.internal:host-gateway'
+        ports:
+            - '${APP_PORT:-80}:80'
+            - '${VITE_PORT:-5173}:${VITE_PORT:-5173}'
+        environment:
+            WWWUSER: '${WWWUSER}'
+            LARAVEL_SAIL: 1
+            XDEBUG_MODE: '${SAIL_XDEBUG_MODE:-off}'
+            XDEBUG_CONFIG: '${SAIL_XDEBUG_CONFIG:-client_host=host.docker.internal}'
+            IGNITION_LOCAL_SITES_PATH: '${PWD}'
+        volumes:
+            - '.:/var/www/html'
+        networks:
+            - frontend_net  # Laravel is accessible by Next.js and WordPress
+            - backend_net   # Laravel can access MySQL
+        depends_on:
+            mysql:
+                condition: service_healthy
+    wordpress:
+        build:
+            context: ./backend
+            dockerfile: Dockerfile.wordpress
+        image: 'wordpress:php8.1-apache'
+        container_name: ecoshops-wp
+        restart: unless-stopped
+        ports:
+            - '${WB_PORT:-8080}:80'
+        environment:
+            LARAVEL_API_URL: ${APP_URL}
+            FRONTEND_URL: '${FRONTEND_URL}'
+            WORDPRESS_SECRET: ${WP_API_SECRET}
+            WORDPRESS_DB_HOST: '${WP_DB_HOST}'
+            WORDPRESS_DB_NAME: '${DB_DATABASE}'
+            WORDPRESS_DB_USER: '${DB_USERNAME}'
+            WORDPRESS_DB_PASSWORD: '${DB_PASSWORD}'
+            WORDPRESS_DB_PORT: '${DB_PORT}'
+        volumes:
+            - './wp-content:/var/www/html/wp-content'
+            - './vendor:/var/www/laravel/vendor'
+        networks:
+            - frontend_net
+        depends_on:
+            - laravel
+    nextjs:
+        build: 
+            context: ../nextjs-frontend
+            dockerfile: Dockerfile.nextjs
+        container_name: ecoshops-frontend
+        restart: unless-stopped
+        ports:
+            - "3000:3000"
+        depends_on:
+            - laravel
+        networks:
+            - frontend_net
+networks:
+    frontend_net:  # Next.js <-> Laravel, WordPress <-> Laravel
+        driver: bridge
+    backend_net:  # Laravel <-> MySQL
+        driver: bridge
+volumes:
+    sail-mysql:
+        driver: local
