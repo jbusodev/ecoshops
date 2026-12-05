@@ -489,7 +489,7 @@ const ShopInfo: React.FC<ShopInfoProps> = ({ errors, setErrors }) => {
 
   return (
     !action || action !== 'edit' ?
-      <div id="shop-details" className="max-w-7xl mx-auto px-2 sm:px-6 md:px-4 lg:px-8 -mt-20 relative">
+      <div id="shop-details" className="max-w-7xl mx-auto px-2 sm:px-6 md:px-4 lg:px-8 -mt-20 relative z-1">
         <section className="shop-details bg-background rounded-lg shadow-xl p-6 md:p-8">
           {showMoodal ?
             // Report Modal

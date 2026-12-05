@@ -90,7 +90,7 @@ const ShopDetails: React.FC<ShopDetailsProps> = ({ types, categories }) => {
 
       {/* Products Section */}
       {!action ? (
-        <div className="max-w-7xl mx-auto px-2 sm:px-6 md:px-4 lg:px-8 py-12">
+        <div className="max-w-7xl mx-auto px-2 sm:px-6 md:px-4 lg:px-8 py-12 z-1">
           <section id='products' className='bg-background p-8 shadow-xl rounded-lg'>
             <div className="flex md:flex-wrap justify-between items-center mb-4">
               <h3 className="text-2xl font-bold text-foreground">{t('products')} ({products && products?.length})</h3>
